@@ -1,0 +1,158 @@
+*{
+    outline:none;
+    max-width:100%;
+    box-sizing: border-box;
+    font-family:sans-serif;
+}
+
+html, body{
+   height:100%;
+}
+
+body{
+    margin:0;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+
+.form{
+    width:400px;
+    border:1px solid #9d9d9d;
+    border-radius:5px;
+    padding:10px;
+}
+
+.multi{
+   display:flex;
+   align-items:center;
+}
+
+.col{
+   width:100%;
+}
+
+.left{
+   text-align:left;
+}
+
+.right{
+   text-align:right;
+}
+
+.texts{
+   margin:10px 0;
+}
+
+.box{
+   background:#fbfbfb;
+   border:1Px solid #c3c3c3;
+   border-radius:4px;
+}
+
+.boxlogo{
+   display:flex;
+   align-items:center;
+   color:#656565;
+}
+
+.box .multi{
+   padding:6px;
+   border-bottom:1px solid #c3c3c3;
+}
+
+.forma{
+   padding:5px;
+}
+
+.forma-title{
+   font-size:0.9em;
+   padding:10px 0;
+
+}
+
+.multi-inputs{
+   display:flex;
+   align-items:center;
+}
+
+.multi-inputs .input{
+   width:100%;
+   margin:3px;
+}
+
+
+input{
+   background:white;
+   border:1px solid #c4c4c4;
+   padding:6px;
+   font-size:1.2em;
+   width:100%;
+   border-radius:3px;
+}
+input:focus{
+   box-shadow:0 0 0 1px #0b6ea7;
+}
+button{
+   width:100%;
+   padding:8px;
+   border:none;
+   background:#0078bd;
+   border-radius:3px;
+}
+button img{
+   width:19px;
+}
+
+.multi-labels{
+   display:flex;
+   align-items:center;
+}
+.label{
+   display:block;
+   width:100%;
+   font-size:0.8em;
+   margin:6px;
+}
+
+
+.rt{
+    animation: rotate 2s linear infinite;
+}
+
+@keyframes rotate{
+   from {
+        transform: rotate(0deg);
+      }
+      to {
+        transform: rotate(360deg);
+      }
+}
+
+.error{
+    border:1px solid red;
+}
+.msg_error{
+   padding:6px;
+   font-size:0.8em;
+   display:flex;
+   align-items:center;
+   background:white;
+   margin:8px 0;
+   border:1px solid #d4d4d4;
+   border-radius:2px;
+}
+
+.error img{
+   margin-right:10px;
+   margin:0 4px;
+}
+
+
+@media (max-width:700px){
+   input{font-size:0.9em;}
+   button{padding:5px;}
+   button img{width:20px;}
+}
+
